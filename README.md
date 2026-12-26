@@ -4,8 +4,14 @@ Unofficial, original schematic role-position trainer for Japanese Party Finder s
 
 **Live:** https://ccachero.github.io/uwu-field-notes/
 
+## Tutorial mode
+
+Select a raid, then **Tutorial**. Chapters follow fight order (UWU incl. Garuda, Ifrit, LB transition and final Ultima; TEA incl. Limit Cut; DSR P1–P7; FRU P1–P5). Each chapter contains sequential mechanic cues, shared actions, all eight role instructions, debuff/adjustment warnings and source links. Mark steps reviewed; progress is stored locally per raid and job slot. For supported steps, a schematic thumbnail and buttons jump to the existing Position guide or Practice drill. The example and guide use a fixed sample; practice retains randomized UWU patterns where supported.
+
+25 chapters / 71 instructional steps / 37 board-linked steps. This is an initial macro-based study outline, not a complete encounter timeline. Written-only steps do not imply a validated simulator or complete dynamic debuff route. JP PF source variants still govern. Game8 remains unverified.
+
 ## How to practice
-- Select UWU, TEA, DSR or FRU, then a mechanic and role.
+- Select UWU, TEA, DSR or FRU, then a mechanic and role. **Tutorial** teaches fight-order cues; Position guide and Practice focus on the drill.
 - **Position guide**: choose a step to see the party's assignment and role-specific guidance.
 - **Practice**: drag or click to move your role. Focus the board and use WASD or arrow keys; Enter checks your position.
 - Toggle hazard cues and other party markers, reveal the target, reset, or select another step. New pattern is available where the UWU drill has variable patterns.
@@ -31,11 +37,11 @@ The Japanese macros above are the source of the graded role assignments. Some ol
 - TEA: [Jagd-ignore reference linked by the JP macro](https://www.youtube.com/watch?v=mxy_ZYEYwlE), [Nukemaru Perfect Alexander](https://www.youtube.com/watch?v=9YgDXyUWbiQ).
 - DSR: [Nukemaru Thordan](https://www.youtube.com/watch?v=Fbb3L-aPJ3A).
 - FRU: [Nukemaru P4](https://www.youtube.com/watch?v=nX2kfaMnCiU), [Nukemaru P5](https://www.youtube.com/watch?v=nzpOdfOyUNo).
-- UWU: [Titan](https://asellog.com/uwu-titan/), [Predation](https://asellog.com/uwu-predation/), [Annihilation](https://asellog.com/uwu-annihilation/), [Suppression](https://asellog.com/uwu-suppression/).
+- UWU: [Preparation and awakening](https://asellog.com/uwu/), [Garuda](https://asellog.com/uwu-garuda/), [Ifrit](https://asellog.com/uwu-ifrit/), [Titan](https://asellog.com/uwu-titan/), [Predation](https://asellog.com/uwu-predation/), [Annihilation](https://asellog.com/uwu-annihilation/), [Suppression](https://asellog.com/uwu-suppression/).
 - Historical UWU geometry cross-check references only (not selected PF strategy): https://ffxiv.tuufless.com/elemental/uwu/04a_predation/ and https://clees.me/guides/uwu/.
 
 Game8 was not verified because its site blocked automated research access.
 
 ## Development
 
-Open `index.html` in a browser. No dependencies or build step. Run `node --test tests/*.test.cjs` (or specify both test files explicitly). GitHub Pages deploys the root of `main`.
+Open `index.html` in a browser. No dependencies or build step. Run `node --test tests/*.test.cjs` (or specify the three test files explicitly). GitHub Pages deploys the root of `main`.
