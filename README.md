@@ -17,6 +17,24 @@ Select a raid, then **Tutorial**. Chapters follow fight order (UWU incl. Garuda,
 - Toggle hazard cues and other party markers, reveal the target, reset, or select another step. New pattern is available where the UWU drill has variable patterns.
 - Read the JP strategy notes and linked references. The new raid modules train fixed assignments and role-group recognition rather than live debuff resolution.
 
+## Timed drills
+
+Choose any raid, supported mechanic and job slot, then **Timed drill**. Choose 8s, 5s or 3s per cue and start. After a three-second countdown, cues resolve automatically in sequence. Move the marker with mouse, touch or arrow/WASD keys; the location at each deadline is graded. The marker carries between cues. UWU Predation generates a fresh schematic pattern and Annihilation a fresh burn-healer scenario on each new run. Other drills retain their current fixed role assignments.
+
+Pause hides the cue and locks movement; switching browser tabs automatically pauses the drill. The post-run review shows correct or missed positions and first time entering the goal. These are artificial learning intervals, not real encounter cast timing, hitboxes or a real-time game emulator. Other players, debuff execution, exact spawns and collision are not simulated.
+
+## Mitigation planner
+
+Choose **Mitigation**, a raid, and Dancer (default), Bard, or Machinist. The available skills and recast/effect values respect the 70/80/90/100 level sync. For example, Shield Samba is 10% and 120s at UWU/TEA, 10% and 90s at DSR, and 15% and 90s at FRU; Improvisation is unavailable in UWU.
+
+- Review the candidate cues, select an ability, and enter the intended **use time** (m:ss from pull).
+- The cooldown checker sorts planned uses by time across the raid and flags reuse before recast, invalid times, or unavailable actions. Unknown times are not treated as validated.
+- UWU has a sparse example schedule informed by JP strategy and sample pull cues. TEA/DSR/FRU have cue-based suggestions, with times intentionally blank. These are starting points—not universal PF mitigation assignments, verified in-game timings, or a complete healing plan.
+- Add/remove custom cues, edit assignments, or reset the current raid/job plan. Edits are saved locally on this browser per raid/job.
+- Party ranged mitigation does not stack with another ranged party reduction; coordinate with healers/tanks and verify actual cast timing, damage type, targetability, and range.
+
+Job action references (official): [Dancer](https://na.finalfantasyxiv.com/jobguide/dancer/), [Bard](https://na.finalfantasyxiv.com/jobguide/bard/), [Machinist](https://na.finalfantasyxiv.com/jobguide/machinist/). The [UWU JP sample timeline](https://asellog.com/uwu/) provides selected cue timing references; New Mintotto macro remains the strategy authority. Other raid candidate mitigation cues use the selected JP macro variants below; they are not a full mitigation spreadsheet.
+
 ## Coverage
 
 | Raid | JP strategy references | Included positioning drills |
@@ -44,4 +62,4 @@ Game8 was not verified because its site blocked automated research access.
 
 ## Development
 
-Open `index.html` in a browser. No dependencies or build step. Run `node --test tests/*.test.cjs` (or specify the three test files explicitly). GitHub Pages deploys the root of `main`.
+Open `index.html` in a browser. No dependencies or build step. Run `node --test tests/*.test.cjs` (or specify all four test files explicitly). GitHub Pages deploys the root of `main`.
