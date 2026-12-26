@@ -1,8 +1,8 @@
-# Ultimate Field Notes
+# JP Raid Trainer
 
 Unofficial, original schematic role-position trainer for Japanese Party Finder strategies in FFXIV Ultimates. Default role: D3 (physical ranged / Dancer).
 
-**Live:** https://ccachero.github.io/uwu-field-notes/
+**Live:** https://ccachero.github.io/jp-raid-trainer/
 
 ## Tutorial mode
 
